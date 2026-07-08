@@ -1,0 +1,16 @@
+# raw sonar logs — too large for git, keep on backup storage
+*.svlz
+*.svlog
+
+# regenerable intermediates and products
+*.npz
+*.tif
+*.tiff
+*.aux.xml
+
+# OS / editor noise
+.DS_Store
+Thumbs.db
+
+# allow the docs example image
+!docs/*.png
