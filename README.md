@@ -1,8 +1,3 @@
----
-output:
-  html_document: default
-  pdf_document: default
----
 # omniscan-sonar-pipeline
 
 Convert raw **Cerulean Omniscan 3D 450 SS** sonar logs (`.svlz` / `.svlog` files

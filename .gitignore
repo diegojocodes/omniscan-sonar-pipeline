@@ -11,6 +11,10 @@
 # OS / editor noise
 .DS_Store
 Thumbs.db
+.Rhistory
+.Rproj.user/
+*.Rproj
+README.html
 
 # allow the docs example image
 !docs/*.png
